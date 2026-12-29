@@ -2,7 +2,7 @@
 # ML Model Robustness and Data Integrity
 
 A study of data poisoning attacks on supervised machine learning models and defence using influence functions, applied to the breast cancer classification dataset.
-
+  
 ## Results
 
 | Stage | Accuracy |
